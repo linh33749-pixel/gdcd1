@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ôn tập GDCD 6 cuối kì 1</title>
+<meta name="claude:search" content="Trò chơi trắc nghiệm ôn tập Giáo dục công dân lớp 6 bằng tiếng Việt, gồm câu chọn đáp án và đúng sai, có chấm điểm và làm lại từ đầu.">
+<style>
+:root{color-scheme:light;box-sizing:border-box;--bg:#fbf5e9;--card:#fff;--ink:#2c2418;--acc:#9a4a1c;--line:#e2d3b8;--ok:#d5efd6;--no:#f8d7d3;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1712;--card:#27211a;--ink:#f1e8d8;--acc:#e59a62;--line:#453a2c;--ok:#1f4426;--no:#53251f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1712;--card:#27211a;--ink:#f1e8d8;--acc:#e59a62;--line:#453a2c;--ok:#1f4426;--no:#53251f}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:16px}
+h1{font-size:1.3rem;color:var(--acc);margin:0 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+button{display:block;width:100%;margin:8px 0;padding:12px;font:inherit;text-align:left;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:10px;cursor:pointer}
+button.ok{background:var(--ok)}button.no{background:var(--no)}button:disabled{cursor:default;color:var(--ink)}
+.main{background:var(--acc);color:var(--card);border:0;text-align:center;font-weight:700}
+small{opacity:.75}details{margin-top:8px}summary{cursor:pointer;color:var(--acc)}
+</style>
+</head>
+<body><main><h1>🤝 Ôn tập GDCD 6</h1><div id="app"></div></main>
+<script>
+const mc=[["Suy nghĩ, nói và làm theo đúng sự thật, bảo vệ sự thật gọi là gì?", "Tôn trọng sự thật", "Tôn trọng kỷ luật", "Giữ gìn chữ tín", "Sống có trách nhiệm"], ["Việc làm nào thể hiện tôn trọng sự thật trong học tập?", "Chủ động báo cô khi bài được chấm thừa điểm", "Nhờ bạn làm giúp rồi nhận là của mình", "Giấu bài điểm kém để bố mẹ không biết", "Chép văn mẫu trên mạng để nộp"], ["Biểu hiện nào KHÔNG phải tôn trọng sự thật?", "Sửa điểm kém thành điểm giỏi trước khi đưa bố mẹ ký", "Kể đúng sự việc đã chứng kiến cho thầy cô", "Góp ý chân thành khi bạn mắc khuyết điểm", "Dũng cảm bênh vực bạn bị vu oan"], ["Người biết tôn trọng sự thật có thái độ thế nào?", "Trung thực, ngay thẳng, dám bảo vệ lẽ phải", "Nói thẳng mọi điều, không cần quan tâm cảm xúc người nghe", "Chỉ nói thật khi có lợi cho mình", "Im lặng trước cái sai để giữ hòa khí"], ["Tôn trọng sự thật mang lại ý nghĩa gì?", "Tâm hồn thanh thản, nâng cao phẩm giá, tạo niềm tin", "Được người khác nể sợ, không ai dám góp ý", "Đạt mọi mục tiêu mà không cần nỗ lực", "Tránh được mọi rắc rối, khó khăn"], ["Vì sao góp ý cho bạn cần chân thành, tế nhị?", "Vì tôn trọng sự thật gắn với tôn trọng, yêu thương, giúp bạn tiến bộ", "Vì nói thẳng bao giờ cũng làm rạn nứt tình bạn", "Vì nói khéo thì bạn không nhận ra lỗi", "Vì người mắc lỗi không bao giờ muốn nghe sự thật"], ["Hành vi nào đúng là tôn trọng sự thật mà vẫn tế nhị?", "Gặp riêng bạn, nhẹ nhàng chỉ ra lỗi để sửa", "Chê ngoại hình bạn trước đám đông", "Nói to khuyết điểm của bạn để cả lớp chê cười", "Tiết lộ bí mật của bạn khi chưa được đồng ý"], ["K làm gãy cán chổi của lớp. K nên làm gì?", "Thẳng thắn nhận lỗi và tìm cách sửa", "Im lặng coi như không biết", "Đổ lỗi cho bạn trực nhật hôm trước", "Giấu chổi sau tủ"], ["Tổ trưởng không ghi M đi muộn vì chơi thân. Em sẽ làm gì?", "Nhắc tổ trưởng ghi trung thực để công bằng", "Im lặng vì là chuyện riêng của hai bạn", "Báo cô để kỷ luật cả hai thật nặng", "Bắt chước M đi muộn"], ["Tự làm, tự giải quyết công việc, không dựa dẫm là phẩm chất nào?", "Tự lập", "Tự tin", "Tự trọng", "Tự giác"], ["Hành động nào thể hiện tính tự lập?", "Tự giặt đồng phục, gấp chăn màn, dọn phòng", "Nhờ bố mẹ xếp cặp sách mỗi tối", "Đợi nhắc nhiều lần mới học bài", "Nhờ người thân dọn đồ mình vừa dùng"], ["Biểu hiện nào trái ngược với tự lập?", "Ỷ lại vào bạn trong nhóm, không làm phần được giao", "Chủ động tìm tài liệu ở thư viện", "Tự đạp xe đến trường khi bố mẹ bận", "Tự học nấu món đơn giản"], ["Người tự lập trong học tập thường:", "Chủ động lập kế hoạch và tự tìm cách giải bài khó", "Chờ thầy cô giải mẫu rồi chép", "Chỉ học môn mình thích", "Hỏi đáp án bạn ngay khi gặp bài khó"], ["Rèn luyện tính tự lập giúp học sinh:", "Tự tin, bản lĩnh, vượt khó và thành công", "Tách biệt, không cần gia đình giúp", "Được mọi người làm thay việc nặng", "Tự quyết mọi việc, không cần nghe người lớn"], ["Khác biệt giữa tự lập và cố chấp, bảo thủ?", "Người tự lập chủ động nhưng vẫn biết lắng nghe góp ý đúng", "Người tự lập không bao giờ hợp tác", "Người tự lập chỉ làm theo ý thích", "Người tự lập từ chối mọi hướng dẫn"], ["Vì sao cần rèn tự lập từ khi đi học?", "Hình thành thói quen tốt, là hành trang cho tương lai", "Vì cha mẹ không còn trách nhiệm chăm sóc", "Vì tự lập chỉ hình thành được ở tuổi THCS", "Vì tự lập thì không bao giờ thất bại"], ["Trời mưa to, bố mẹ chưa đến đón. P nên làm gì?", "Trú ở nơi an toàn, mượn điện thoại bác bảo vệ báo bố mẹ", "Đứng khóc, trách bố mẹ", "Chạy về dưới mưa lớn", "Đi theo người lạ hứa chở về"], ["Gặp bài Tiếng Anh khó, cách nào thể hiện tự lập?", "Xem lại lý thuyết, tra từ điển, tự nghĩ cách giải", "Bỏ trống, hôm sau mượn vở chép", "Nhờ bạn làm giúp toàn bộ", "Nói dối là mất vở"], ["Tự nhận thức bản thân là hiểu rõ điều gì?", "Đặc điểm, tính cách, sở thích, thói quen, điểm mạnh, yếu của mình", "Gia cảnh và điểm mạnh, yếu của bạn bè", "Chỉ thành tích và ưu điểm của mình", "Người khác đánh giá ngoại hình mình thế nào"], ["Đâu là điểm mạnh của một học sinh?", "Vẽ đẹp, giao tiếp tự tin, hòa đồng", "Hay trì hoãn, nộp bài chậm", "Dễ nổi nóng khi bị góp ý", "Ngại phát biểu vì sợ sai"], ["Tự nhận thức đúng có ý nghĩa gì?", "Tự tin, phát huy điểm mạnh, khắc phục điểm yếu", "Luôn thấy mình vượt trội hơn mọi người", "Che giấu được mọi khuyết điểm", "Không cần phấn đấu thêm"], ["Đâu là tự nhận thức đúng (không tự ti, tự cao)?", "Biết mình hát hay nhưng phát âm tiếng Anh chưa chuẩn nên luyện thêm", "Cho rằng mình chẳng có gì nổi bật", "Tự hào quá mức, coi thường bạn khác", "Phủ nhận mọi lời khen"], ["D tính nhẩm nhanh nhưng hay đọc sót đề. D nên làm gì?", "Phát huy tính nhanh, rèn thói quen gạch chân từ khóa", "Không cần kiểm tra lại bài", "Chán nản, bỏ bê ôn tập", "Đổ lỗi cho đề quá dài"], ["Bạn góp ý K nhiệt tình nhưng đôi khi nóng nảy. K nên:", "Vui vẻ tiếp thu, rèn tính kiềm chế", "Tức giận cãi lại", "Buồn bã xin rút khỏi nhóm", "Phớt lờ góp ý"]];
+const tf=[["Nam nhặt được đồng hồ của một bạn lớp dưới, rủ Quân giữ bí mật để bán lấy tiền chia nhau. Quân từ chối và khuyên nộp phòng Bảo vệ để trả lại.", ["Quân từ chối là biểu hiện tôn trọng sự thật, ngay thẳng.", 1], ["Nam rủ giữ bí mật để chiếm đoạt là không trung thực.", 1], ["Nếu Quân giữ bí mật giúp thì tình bạn sẽ bền chặt hơn.", 0], ["Nếu Nam vẫn giữ, Quân nên thuyết phục lần nữa rồi báo thầy cô.", 1]], ["Lan học lớp 6, trường cách nhà 3 km. Thấy bố mẹ bận, Lan xin tự đạp xe. Em dậy sớm hơn 15 phút, đi sát lề phải, đúng luật.", ["Lan xin tự đạp xe là biểu hiện tự lập.", 1], ["Dậy sớm, đi đúng luật cho thấy em biết tự lo và giữ an toàn.", 1], ["Lan làm vậy là liều lĩnh, không nghe lời cha mẹ.", 0], ["Xe hỏng lốp, Lan dắt vào tiệm sửa hoặc nhờ hỗ trợ là tự lập.", 1]], ["Minh thích đọc sách, giọng kể truyền cảm nhưng rụt rè, hay quên lời trước đám đông. Được cô động viên đi thi, Minh nghĩ mình chắc chắn sẽ làm hỏng tiết mục.", ["Điểm mạnh của Minh là thích đọc sách, giọng kể truyền cảm.", 1], ["Minh đã bước đầu nhận ra điểm yếu của mình.", 1], ["Nghĩ “chắc chắn làm hỏng” là tự nhận thức rất chính xác.", 0], ["Minh nên nhận lời và tập kể trước nhóm bạn thân nhiều lần.", 1]], ["Linh viết chữ đẹp nhưng lúng túng khi tìm thông tin. Do chưa biết xếp thời gian, Linh chép bài nhóm chưa xong. Em định nói dối là mất điện, nhưng rồi nhận lỗi và làm nốt giờ ra chơi.", ["Linh có điểm mạnh viết đẹp, hạn chế tìm thông tin và xếp thời gian.", 1], ["Linh không nói dối mà nhận lỗi là tôn trọng sự thật.", 1], ["Làm nốt giờ ra chơi cho thấy Linh không tự lập, thiếu hợp tác.", 0], ["Bài học: trung thực, không đổ lỗi, chủ động sửa sai.", 1]]];
+const essay=[];
+const mix=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
+const app=document.getElementById('app');let qs,i,score;
+function el(tag,text,cls,parent=app){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;parent.append(e);return e}
+function start(){
+ qs=mix(mc).map(([q,a,...w])=>({q,o:mix([a,...w]),a}));
+ tf.forEach(([p,...items])=>items.forEach(([s,v])=>qs.push({p,q:s,o:['Đúng','Sai'],a:v?'Đúng':'Sai'})));
+ i=score=0;show()}
+function show(){
+ app.innerHTML='';scrollTo(0,0);
+ if(i===qs.length)return end();
+ const x=qs[i];el('small',`Câu ${i+1}/${qs.length} · Đúng ${score}`);
+ const c=el('div','','card');
+ if(x.p)el('p','📜 '+x.p,'',c);
+ el('b',x.q,'',c);
+ x.o.forEach(o=>{const b=el('button',o);b.onclick=()=>{
+  const bs=[...app.querySelectorAll('button')];
+  bs.forEach(k=>{k.disabled=true;if(k.textContent===x.a)k.className='ok'});
+  if(o===x.a)score++;else b.className='no';
+  el('button',i+1<qs.length?'Câu tiếp theo →':'Xem kết quả','main').onclick=()=>{i++;show()}}});
+ el('button','↺ Làm lại từ đầu').onclick=start}
+function end(){
+ el('div',`🎉 Em đúng ${score}/${qs.length} câu (${(score/qs.length*10).toFixed(1)} điểm)`,'card');
+ el('button','↺ Làm lại từ đầu','main').onclick=start;
+ essay.forEach(([q,a])=>{const c=el('div','','card');el('b',q,'',c);const d=el('details','','',c);el('summary','Xem gợi ý','',d);el('p',a,'',d)})}
+start();
+</script>
+</body>
+</html>
